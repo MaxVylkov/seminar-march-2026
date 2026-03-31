@@ -340,6 +340,234 @@ M. Cadeddu, F. Dordei, C. Giunti, \\ K. Kouzakov, E. Picciau and A. Studenikin, 
 \end{frame}
 
 
+%% ============================================================
+%% SATURNE — MOVED TO BEGINNING
+%% ============================================================
+\section{SATURNE project}
+% SATURNE Project
+\begin{frame}{SATURNE Project (NCPhM)}
+\begin{columns}
+\column{0.6\textwidth}
+\begin{block}{}
+	SATURNE aims to study coherent elastic neutrino-atom scattering and search for neutrino magnetic moment.
+\end{block}
+\textbf{Project goals:}
+\begin{itemize}
+\item First detection of neutrino-atom scattering
+\item Search for neutrino magnetic moment
+\end{itemize}
+\textbf{He-II based detector:}
+\begin{itemize}
+\item Sensitivity to recoil energies $\sim$2 meV
+\item Sensitivity to neutrino-atom scattering
+\end{itemize}
+\column{0.4\textwidth}
+\includegraphics[width=\textwidth]{sigma.png}
+M. Cadeddu, F. Dordei, C. Giunti, \\ K. Kouzakov, E. Picciau and A. Studenikin, Phys. Rev. D 100 (2019)
+\end{columns}
+\end{frame}
+
+% Process Dynamics in SATURNE
+\begin{frame}{Process dynamics in SATURNE}
+\begin{columns}
+\column{0.5\textwidth}
+\textbf{Experimental stages:}
+\begin{enumerate}
+\item Neutrino scattering
+\item Recoil atom production
+\item Quasiparticle generation
+\item Detection
+\end{enumerate}
+\textbf{Aim:}
+\begin{itemize}
+    \item Obtain quasiparticle spectrum from tritium source neutrino scattering
+\end{itemize}
+\column{0.5\textwidth}
+\includegraphics[width=\textwidth]{pic1.png}
+\end{columns}
+\end{frame}
+
+\subsection{Single quasiparticle generation}
+% Neutrino scattering with recoil energy < 2 meV
+\begin{frame}{Neutrino scattering with recoil energy < 2 meV}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{With collective effects:}
+\[
+\frac{d\sigma}{dT} = \int \frac{d\sigma^{\rm CE\nu AS}}{dq} S(q,T) dq
+\]
+Dynamic structure factor:
+\[
+S(q,\omega) = S_s
+\]
+\end{column}
+\begin{column}{0.5\textwidth}
+\includegraphics[width=1\textwidth]{all2.png}
+\end{column}
+\end{columns}
+\begin{block}{Key findings}
+\begin{itemize}
+\item Collective effects \textcolor{red}{significantly affect} cross section at $T \sim 1$ meV
+\item Roton production shows \textcolor{blue}{resonant behavior} at $E \approx \Delta_{\rm rot}$
+\end{itemize}
+\end{block}
+K. Kouzakov et al., Phys. Atom. Nucl (2025) (accepted)
+\end{frame}
+
+\subsection{$^{55}$Fe Calibration Source}
+% Fe-55 as calibration source
+\begin{frame}{$^{55}$Fe as a calibration source for SATURNE}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\textbf{Three interaction channels at 5.9 keV:}
+\begin{itemize}
+    \item Coherent photon-atom scattering (CPAS)
+    \item Incoherent (Compton) scattering (ICS)
+    \item Photoelectric effect
+\end{itemize}
+\textbf{Differential cross section:}
+\[
+\frac{d\sigma}{d\Omega} = \sigma_{\rm Th}
+\!\left[\bigl(F_{\rm coh}(q)\bigr)^2 S(q)
++ F_{\rm inc}(q)\right]
+\]
+\footnotesize
+$\sigma_{\rm Th} = \tfrac{1}{2}r_0^2(1{+}\cos^2\!\theta)$,\;
+$q = 2\omega\sin(\theta/2)$\\[4pt]
+\normalsize
+\textbf{Results at $\omega = 5.9$ keV:}\\[2pt]
+\footnotesize
+\begin{tabular}{lc}
+\hline
+Channel & $\sigma$, $10^{-25}$ cm$^2$ \\
+\hline
+CPAS (coherent) & $7.51$ \\
+ICS (incoherent) & $8.88$ \\
+Photoeffect & $\approx 11$ \\
+\hline
+\textbf{Total} & $\mathbf{27.3}$ \\
+\hline
+\end{tabular}
+\end{column}
+\begin{column}{0.52\textwidth}
+\includegraphics[width=\textwidth]{All_final.pdf}
+\footnotesize
+\centering Photoeffect, CPAS and ICS cross sections vs.\ photon energy
+\end{column}
+\end{columns}
+\end{frame}
+
+% Calibration strategy
+\begin{frame}{Calibration strategy: cross section fractions}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Total cross section:}
+\[
+\sigma_{\rm tot} = \sigma_{\rm coh} + \sigma_{\rm inc} + \sigma_{\rm phot}
+= 2.73\times10^{-24}~\text{cm}^2
+\]
+Agreement with experiment [McCrary et al., 1970]:
+\[
+\sigma_{\rm tot}^{\rm exp} = (2.77\pm0.11)\times10^{-24}~\text{cm}^2
+\]
+\textbf{Channel fractions:}
+\begin{itemize}
+    \item $\beta_{\rm coh} \approx 27\%$ — coherent (CPAS)
+    \item $\beta_{\rm inc} \approx 32\%$ — Compton (ICS)
+    \item $\beta_{\rm phot} \approx 41\%$ — photoeffect
+\end{itemize}
+\textbf{Mean free paths in He-II:}
+\begin{itemize}
+    \item $\lambda_{\rm coh} \approx 61$ cm
+    \item $\lambda_{\rm inel} \approx 23$ cm
+\end{itemize}
+Single-interaction regime for test cell (${\sim}10$ cm).
+\end{column}
+\begin{column}{0.5\textwidth}
+\includegraphics[width=\textwidth]{cohVsinc.png}
+\footnotesize
+\centering CPAS and ICS cross sections vs.\ photon energy\vspace{4pt}
+\normalsize
+\begin{block}{Key implication}
+CPAS events (${\sim}27\%$) produce recoil energies ${\sim}20$ meV --- comparable to CE$\nu$AS signal in SATURNE.
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\subsection{Geant4 Monte Carlo Simulation}
+% Geant4 geometry
+\begin{frame}{Geant4 simulation: detector geometry and interaction channels}
+\begin{columns}[T]
+\begin{column}{0.52\textwidth}
+\textbf{Cylindrical $^4$He cell (liquid, 10 mK):}
+\begin{itemize}
+    \item $R = 2.5$ cm, $H = 10$ cm, $\rho = 0.145$ g/cm$^3$
+    \item Detection surface: top only ($z \geq 4.85$ cm)\\
+          surface detection probability $\beta_{\rm det} = 0.3$
+\end{itemize}
+\textbf{Two interaction channels (tritium $\bar\nu_e$, $\langle E\rangle\approx12.9$ keV):}
+\begin{enumerate}
+\item \textbf{$T_R < 2$ meV} (8.7\% of events)\\
+      direct QP generation via $S(q)$ sampling
+\item \textbf{$T_R \geq 2$ meV} (91.3\% of events)\\
+      He recoil atom $\to$ Cherenkov QP cascade:
+      \[
+        \cos\theta = \frac{\varepsilon(q)+q^2/2m}{q\cdot v},\quad
+        \vec{p}\,' = \vec{p} - \hbar q\,\hat{n}
+      \]
+      Landau threshold: $v < v_L = 46$ m/s $\Rightarrow$ no emission
+\end{enumerate}
+\end{column}
+\begin{column}{0.48\textwidth}
+\includegraphics[width=\textwidth]{cascade_analysis.png}
+\footnotesize\centering
+$q$-spectrum vs.\ $S(q)$, QPs on $\varepsilon(q)$, energy balance,\\kinematic limits vs.\ atom energy
+\end{column}
+\end{columns}
+\end{frame}
+
+% Geant4 QP efficiency
+\begin{frame}{Geant4 simulation: quasiparticle evaporation efficiency}
+\begin{columns}[T]
+\begin{column}{0.52\textwidth}
+\textbf{Run: 1000 neutrino events (Geant4 MC)}\\[4pt]
+\footnotesize
+\begin{tabular}{lc}
+\hline
+Quantity & Value \\
+\hline
+QP generated (total) & 24\,291 \\
+\quad rotons ($q > 1.2$~\AA$^{-1}$) & 22\,099 (91\%) \\
+\quad phonons & 2\,192 (9\%) \\
+Average per event & $\sim$24 QP \\
+Average QP energy & $\sim$1.16 meV \\
+\hline
+QP evaporated (detected) & 2\,151 \\
+\hline
+\textbf{Evaporation efficiency} & $\boldsymbol{\approx 8.9\%}$ \\
+\hline
+\end{tabular}
+\normalsize\\[6pt]
+\textbf{Loss budget:}
+\begin{itemize}
+    \item $\sim$91\% — absorbed by walls/bottom (geometry)
+    \item $\times\,\beta_{\rm det} = 0.3$ at top surface
+\end{itemize}
+\begin{alertblock}{}
+\small $\varepsilon_{\rm evap} \approx 8.9\%$ for a 2.5 cm $\times$ 10 cm cell
+\end{alertblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\includegraphics[width=\textwidth]{cascade_spectra.png}
+\footnotesize\centering
+$N_{\rm QP}(E_{\rm atom})$, energy efficiency,\\phonon/roton composition vs.\ energy
+\end{column}
+\end{columns}
+\end{frame}
+%% ============================================================
+
+
 \section{Superfluid Helium}
 % Slide 9: Superfluid Helium (He-II)
 \begin{frame}{Superfluid Helium (He-II)}
@@ -570,6 +798,92 @@ where dissipator:
 \end{frame}
 
 
+\subsection{OQS formalism for neutrino-HeII scattering}
+% Recoil Atom Dynamics
+\begin{frame}{Recoil Atom Dynamics in HeII}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Before:}
+\begin{itemize}
+\item Neutrino + Atom (He)
+\end{itemize}
+\textbf{After:}
+\begin{itemize}
+\item Neutrino + recoiling atom (He)
+\item Recoil energy: 2--100 meV
+\end{itemize}
+\end{column}
+\begin{column}{0.5\textwidth}
+\textbf{Open quantum system:}
+\begin{itemize}
+\item \textcolor{blue}{System}: Recoil atom
+\item \textcolor{blue}{Environment}: Superfluid helium
+\item Processes:
+\begin{itemize}
+\item Quasiparticle excitation
+\item Energy dissipation
+\end{itemize}
+\end{itemize}
+\textbf{Theoretical description:}
+\[
+H = H_{\text{atom}} + H_{\text{HeII}} + H_{\text{int}}
+\]
+\end{column}
+\end{columns}
+\begin{block}{Post-scattering processes}
+\begin{itemize}
+\item Cascade of energetic He atoms
+\item Phonon/roton excitations
+\end{itemize}
+\end{block}
+\end{frame}
+
+% OQS Formalism for Neutrino Scattering on HeII
+\begin{frame}{OQS Formalism for Neutrino Scattering on HeII}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{itemize}
+\item Evolution equation:
+\[
+\frac{d}{dt} \rho(t) = -i\left[H_I(t), \rho(t)\right]
+\]
+\item Density matrix decomposition:
+\[
+\rho(t) \approx \rho_S(t) \otimes \rho_B
+\]
+\item Interaction:
+\[
+H_I = \sum_{\alpha} A_\alpha \otimes B_\alpha \sim j_{\mu}J^{\mu}
+\]
+\end{itemize}
+K.Matchev, et al. Superfluid effective field
+theory for dark matter direct detection, JHEP, 2022.
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{itemize}
+\item Equation for reduced density matrix:
+\scriptsize
+\begin{align*}
+\frac{d}{dt} \rho_S(t) = \int_0^{\infty} ds \, \text{tr}_B \big\{ &H_I(t-s) \rho_S(t) \rho_B H_I(t) \\
+&- H_I(t) H_I(t-s) \rho_S(t) \rho_B \big\} + \text{h.c.}
+\end{align*}
+\normalsize
+\scriptsize
+\begin{align*}
+\frac{d}{dt} \rho_S(t) \sim \sum_{\omega,\omega'} \sum_{\alpha,\beta} &e^{i(\omega'-\omega)t} \Gamma_{\alpha\beta}(\omega) \\
+\times \big[ &j_\beta(\omega) \rho_S(t) j_\alpha^{\dagger}(\omega') \\
+- &j_\alpha^{\dagger}(\omega') j_\beta(\omega) \rho_S(t) \big] + \text{h.c.}
+\end{align*}
+\normalsize
+\item Correlation function:
+\[
+\Gamma_{\alpha\beta} \equiv \int_0^{\infty} ds \, e^{i\omega s} \langle J_\alpha^{\dagger}(t) J_\beta(t-s)\rangle
+\]
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
 %% ============================================================
 %% MC SIMULATION SECTION (5 slides)
 %% ============================================================
@@ -749,423 +1063,84 @@ $E \to \text{kin.}$ & 2\% & 41\% \\
 %% ============================================================
 
 
-\section{SATURNE project}
-% Slide 13: SATURNE Project
-\begin{frame}{SATURNE Project (NCPhM)}
-\begin{columns}
-\column{0.6\textwidth}
-\begin{block}{}
-	SATURNE aims to study coherent elastic neutrino-atom scattering and search for neutrino magnetic moment.
+% KEY RESULTS (expanded) — moved to end
+\begin{frame}{Key Results}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\begin{block}{OQS formalism (K. Stankevich et al., PRD 2025)}
+\small
+For superfluid helium:
+\[
+\Gamma_{\alpha\beta}(Q,\omega) \approx \Gamma_{00}(Q,\omega) \sim S(Q,\omega)
+\]
+Lindblad equation obtained:
+\[
+\dot\rho_S = -i[H_{LS},\rho_S] + \mathcal{D}(\rho_S)
+\]
+\[
+\mathcal{D}(\rho_S) = \sum_\omega \Gamma_{00}(\omega)\!\left(j_0\rho_S j_0^\dagger - \tfrac{1}{2}\{j_0^\dagger j_0,\rho_S\}\right)
+\]
 \end{block}
-\textbf{Project goals:}
-\begin{itemize}
-\item First detection of neutrino-atom scattering
-\item Search for neutrino magnetic moment
-\end{itemize}
-\textbf{He-II based detector:}
-\begin{itemize}
-\item Sensitivity to recoil energies $\sim$2 meV
-\item Sensitivity to neutrino-atom scattering
-\end{itemize}
-\column{0.4\textwidth}
-\includegraphics[width=\textwidth]{sigma.png}
-M. Cadeddu, F. Dordei, C. Giunti, \\ K. Kouzakov, E. Picciau and A. Studenikin, Phys. Rev. D 100 (2019)
-\end{columns}
-\end{frame}
-
-% Slide 15: Process Dynamics in SATURNE
-\begin{frame}{Process dynamics in SATURNE}
-\begin{columns}
-\column{0.5\textwidth}
-\textbf{Experimental stages:}
-\begin{enumerate}
-\item Neutrino scattering
-\item Recoil atom production
-\item Quasiparticle generation
-\item Detection 
-\end{enumerate}
-\textbf{Aim:}
-\begin{itemize}
-    \item Obtain quasiparticle spectrum from tritium source neutrino scattering
-\end{itemize}
-\column{0.5\textwidth}
-\includegraphics[width=\textwidth]{pic1.png}
-\end{columns}
-\end{frame}
-
-\subsection{$^{55}$Fe Calibration Source}
-
-% Slide: Fe-55 as calibration source for SATURNE
-\begin{frame}{$^{55}$Fe as a calibration source for SATURNE}
-\begin{columns}[T]
-\begin{column}{0.48\textwidth}
-\textbf{Three interaction channels at 5.9 keV:}
-\begin{itemize}
-    \item Coherent photon-atom scattering (CPAS)
-    \item Incoherent (Compton) scattering (ICS)
-    \item Photoelectric effect
-\end{itemize}
-\textbf{Differential cross section:}
-\[
-\frac{d\sigma}{d\Omega} = \sigma_{\rm Th}
-\!\left[\bigl(F_{\rm coh}(q)\bigr)^2 S(q)
-+ F_{\rm inc}(q)\right]
-\]
-\footnotesize
-$\sigma_{\rm Th} = \tfrac{1}{2}r_0^2(1{+}\cos^2\!\theta)$,\;
-$q = 2\omega\sin(\theta/2)$\\[4pt]
-\normalsize
-\textbf{Results at $\omega = 5.9$ keV:}\\[2pt]
-\footnotesize
-\begin{tabular}{lc}
-\hline
-Channel & $\sigma$, $10^{-25}$ cm$^2$ \\
-\hline
-CPAS (coherent) & $7.51$ \\
-ICS (incoherent) & $8.88$ \\
-Photoeffect & $\approx 11$ \\
-\hline
-\textbf{Total} & $\mathbf{27.3}$ \\
-\hline
-\end{tabular}
-\end{column}
-\begin{column}{0.52\textwidth}
-\includegraphics[width=\textwidth]{All_final.pdf}
-\footnotesize
-\centering Photoeffect, CPAS and ICS cross sections vs.\ photon energy
-\end{column}
-\end{columns}
-\end{frame}
-
-% Slide: Calibration strategy — cross section fractions
-\begin{frame}{Calibration strategy: cross section fractions}
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\textbf{Total cross section:}
-\[
-\sigma_{\rm tot} = \sigma_{\rm coh} + \sigma_{\rm inc} + \sigma_{\rm phot}
-= 2.73\times10^{-24}~\text{cm}^2
-\]
-Agreement with experiment [McCrary et al., 1970]:
-\[
-\sigma_{\rm tot}^{\rm exp} = (2.77\pm0.11)\times10^{-24}~\text{cm}^2
-\]
-\textbf{Channel fractions:}
-\begin{itemize}
-    \item $\beta_{\rm coh} \approx 27\%$ — coherent (CPAS)
-    \item $\beta_{\rm inc} \approx 32\%$ — Compton (ICS)
-    \item $\beta_{\rm phot} \approx 41\%$ — photoeffect
-\end{itemize}
-\textbf{Mean free paths in He-II:}
-\begin{itemize}
-    \item $\lambda_{\rm coh} \approx 61$ cm
-    \item $\lambda_{\rm inel} \approx 23$ cm
-\end{itemize}
-Single-interaction regime for test cell (${\sim}10$ cm).
+\begin{block}{$^{55}$Fe calibration}
+\small
+$\sigma_{\rm tot} = 2.73\times10^{-24}$~cm$^2$\;(exp.\;$2.77\pm0.11$)\\
+CPAS: 27\%, ICS: 32\%, photoeffect: 41\%\\
+$\lambda_{\rm inel} \approx 23$~cm $\Rightarrow$ single-interaction regime
+\end{block}
 \end{column}
 \begin{column}{0.5\textwidth}
-\includegraphics[width=\textwidth]{cohVsinc.png}
-\footnotesize
-\centering CPAS and ICS cross sections vs.\ photon energy\vspace{4pt}
-\normalsize
-\begin{block}{Key implication}
-CPAS events (${\sim}27\%$) produce recoil energies ${\sim}20$ meV --- comparable to CE$\nu$AS signal in SATURNE.
+\begin{block}{MCWF simulation ($E_0 = 60$~meV)}
+\small
+\begin{tabular}{lcc}
+\hline
+ & No cascade & With cascade \\
+\hline
+$\langle N_{\rm qp}\rangle$ & $53.3\pm1.8$ & $33.6\pm2.4$ \\
+$\langle N_{\rm atoms}\rangle$ & --- & $37.2\pm3.8$ \\
+$E \to$ QP & 98\% & 59\% \\
+$E \to$ kinetic & 2\% & 41\% \\
+\hline
+\end{tabular}\\[4pt]
+Two-stage: fast atoms $\to$ cascade,\\slow atoms ($E\sim\Delta$) $\to$ quasiparticles.\\
+Cascade size $\sim 7$~\AA
+\end{block}
+\begin{block}{Geant4 MC (tritium $\bar\nu_e$)}
+\small
+$\sim$24 QP per event \;(91\% rotons, 9\% phonons)\\
+Evaporation efficiency $\varepsilon_{\rm evap} \approx 8.9\%$\\
+(cell $R=2.5$~cm $\times H=10$~cm)
 \end{block}
 \end{column}
 \end{columns}
 \end{frame}
 
-\subsection{Geant4 Monte Carlo Simulation}
-
-% Slide: Geant4 — geometry and channels
-\begin{frame}{Geant4 simulation: detector geometry and interaction channels}
-\begin{columns}[T]
-\begin{column}{0.52\textwidth}
-\textbf{Cylindrical $^4$He cell (liquid, 10 mK):}
-\begin{itemize}
-    \item $R = 2.5$ cm, $H = 10$ cm, $\rho = 0.145$ g/cm$^3$
-    \item Detection surface: top only ($z \geq 4.85$ cm)\\
-          surface detection probability $\beta_{\rm det} = 0.3$
-\end{itemize}
-\textbf{Two interaction channels (tritium $\bar\nu_e$, $\langle E\rangle\approx12.9$ keV):}
-\begin{enumerate}
-\item \textbf{$T_R < 2$ meV} (8.7\% of events)\\
-      direct QP generation via $S(q)$ sampling
-\item \textbf{$T_R \geq 2$ meV} (91.3\% of events)\\
-      He recoil atom $\to$ Cherenkov QP cascade:
-      \[
-        \cos\theta = \frac{\varepsilon(q)+q^2/2m}{q\cdot v},\quad
-        \vec{p}\,' = \vec{p} - \hbar q\,\hat{n}
-      \]
-      Landau threshold: $v < v_L = 46$ m/s $\Rightarrow$ no emission
-\end{enumerate}
-\end{column}
-\begin{column}{0.48\textwidth}
-\includegraphics[width=\textwidth]{cascade_analysis.png}
-\footnotesize\centering
-$q$-spectrum vs.\ $S(q)$, QPs on $\varepsilon(q)$, energy balance,\\kinematic limits vs.\ atom energy
-\end{column}
-\end{columns}
-\end{frame}
-
-% Slide: Geant4 — evaporation efficiency results
-\begin{frame}{Geant4 simulation: quasiparticle evaporation efficiency}
-\begin{columns}[T]
-\begin{column}{0.52\textwidth}
-\textbf{Run: 1000 neutrino events (Geant4 MC)}\\[4pt]
-\footnotesize
-\begin{tabular}{lc}
-\hline
-Quantity & Value \\
-\hline
-QP generated (total) & 24\,291 \\
-\quad rotons ($q > 1.2$~\AA$^{-1}$) & 22\,099 (91\%) \\
-\quad phonons & 2\,192 (9\%) \\
-Average per event & $\sim$24 QP \\
-Average QP energy & $\sim$1.16 meV \\
-\hline
-QP evaporated (detected) & 2\,151 \\
-\hline
-\textbf{Evaporation efficiency} & $\boldsymbol{\approx 8.9\%}$ \\
-\hline
-\end{tabular}
-\normalsize\\[6pt]
-\textbf{Loss budget:}
-\begin{itemize}
-    \item $\sim$91\% — absorbed by walls/bottom (geometry)
-    \item $\times\,\beta_{\rm det} = 0.3$ at top surface
-\end{itemize}
-\begin{alertblock}{}
-\small $\varepsilon_{\rm evap} \approx 8.9\%$ for a 2.5 cm $\times$ 10 cm cell
-\end{alertblock}
-\end{column}
-\begin{column}{0.48\textwidth}
-\includegraphics[width=\textwidth]{cascade_spectra.png}
-\footnotesize\centering
-$N_{\rm QP}(E_{\rm atom})$, energy efficiency,\\phonon/roton composition vs.\ energy
-\end{column}
-\end{columns}
-\end{frame}
-
-\subsection{Single quasiparticle generation}
-
-% Slide 16: Neutrino Scattering with Recoil Energy < 2 meV
-\begin{frame}{Neutrino scattering with recoil energy < 2 meV}
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\textbf{With collective effects:}
-\[
-\frac{d\sigma}{dT} = \int \frac{d\sigma^{\rm CE\nu AS}}{dq} S(q,T) dq
-\]
-Dynamic structure factor:
-\[
-S(q,\omega) = S_s 
-\]
-\end{column}
-\begin{column}{0.5\textwidth}
-\includegraphics[width=1\textwidth]{all2.png}
-\end{column}
-\end{columns}
-\begin{block}{Key findings}
-\begin{itemize}
-\item Collective effects \textcolor{red}{significantly affect} cross section at $T \sim 1$ meV
-\item Roton production shows \textcolor{blue}{resonant behavior} at $E \approx \Delta_{\rm rot}$
-\end{itemize}
-\end{block}
-K. Kouzakov et al., Phys. Atom. Nucl (2025) (accepted)
-\end{frame}
-
-\subsection{OQS formalism for neutrino-HeII scattering}
-% Slide 17: Recoil Atom Dynamics in HeII
-\begin{frame}{Recoil Atom Dynamics in HeII}
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\textbf{Before:}
-\begin{itemize}
-\item Neutrino + Atom (He) 
-\end{itemize}
-\textbf{After:}
-\begin{itemize}
-\item Neutrino + recoiling atom (He)
-\item Recoil energy: 2-100 meV
-\end{itemize}
-\end{column}
-\begin{column}{0.5\textwidth}
-\textbf{Open quantum system:}
-\begin{itemize}
-\item \textcolor{blue}{System}: Recoil atom
-\item \textcolor{blue}{Environment}: Superfluid helium
-\item Processes:
-\begin{itemize}
-\item Quasiparticle excitation
-\item Energy dissipation
-\end{itemize}
-\end{itemize}
-\textbf{Theoretical description:}
-\[
-H = H_{\text{atom}} + H_{\text{HeII}} + H_{\text{int}}
-\]
-\end{column}
-\end{columns}
-\begin{block}{Post-scattering processes}
-\begin{itemize}
-\item Cascade of energetic He atoms
-\item Phonon/roton excitations
-\end{itemize}
-\end{block}
-\end{frame}
-
-% Slide 18: OQS Formalism for Neutrino Scattering on HeII
-\begin{frame}{OQS Formalism for Neutrino Scattering on HeII}
-
-\begin{columns}[T]
-\begin{column}{0.5\textwidth}
-\begin{itemize}
-
-%\item Total Hamiltonian:
-%\[
-%H = H_S + H_B + H_I
-%\] 
-
-\item Evolution equation:
-\[
-\frac{d}{dt} \rho(t) = -i\left[H_I(t), \rho(t)\right]
-\]
-
-\item Density matrix decomposition:
-\[
-\rho(t) \approx \rho_S(t) \otimes \rho_B
-\]
-
-\item Interaction:
-\[
-H_I = \sum_{\alpha} A_\alpha \otimes B_\alpha \sim j_{\mu}J^{\mu}
-\]
-\end{itemize}
-K.Matchev, et al. Superfluid effective field
-theory for dark matter direct detection, JHEP, 2022. 
-\end{column}
-\begin{column}{0.5\textwidth}
-\begin{itemize}
-\item Equation for reduced density matrix:
-\scriptsize
-\begin{align*}
-\frac{d}{dt} \rho_S(t) = \int_0^{\infty} ds \, \text{tr}_B \big\{ &H_I(t-s) \rho_S(t) \rho_B H_I(t) \\
-&- H_I(t) H_I(t-s) \rho_S(t) \rho_B \big\} + \text{h.c.}
-\end{align*}
-\normalsize
-
-\scriptsize
-\begin{align*}
-\frac{d}{dt} \rho_S(t) \sim \sum_{\omega,\omega'} \sum_{\alpha,\beta} &e^{i(\omega'-\omega)t} \Gamma_{\alpha\beta}(\omega) \\
-\times \big[ &j_\beta(\omega) \rho_S(t) j_\alpha^{\dagger}(\omega') \\
-- &j_\alpha^{\dagger}(\omega') j_\beta(\omega) \rho_S(t) \big] + \text{h.c.}
-\end{align*}
-\normalsize
-\item Correlation function:
-\[
-\Gamma_{\alpha\beta} \equiv \int_0^{\infty} ds \, e^{i\omega s} \langle J_\alpha^{\dagger}(t) J_\beta(t-s)\rangle
-\]
-\end{itemize}
-\end{column}
-\end{columns}
-\end{frame}
-% Slide 19: Key Results
-\begin{frame}{Key results}
-\begin{block}{}
-    K. Stankevich, A. Studenikin, M. Vyalkov, "Generalized Lindblad master equation for neutrino evolution", Phys. Rev. D 111, \textbf{2025} 
-\end{block} 
-\begin{block}{For superfluid helium}
-\[
-\Gamma_{\alpha\beta}(Q, \omega) \approx \Gamma_{00}(Q, \omega) \sim S(Q,\omega)
-\]
-\end{block}
-
-\begin{block}{We obtain the Lindblad equation}
-\[
-\frac{d}{dt} \rho_S(t) = -i\left[H_{LS}, \rho_S(t)\right] + \mathcal{D}(\rho_S(t))
-\]
-\end{block}
-
-\begin{block}{}
-\[
-\mathcal{D}(\rho_S) = \sum_\omega \Gamma_{00}(\omega) \left( 
-j_0(\omega) \rho_S j_0^{\dagger}(\omega) - \frac{1}{2} \left\{ 
-j_0^{\dagger}(\omega) j_0(\omega), \rho_S 
-\right\} 
-\right)
-\]
-\end{block}
-\end{frame}
 
 \section{Conclusion}
 
-% Slide 20: Conclusion
 \begin{frame}{Conclusion}
 \begin{block}{Results}
 \begin{itemize}
-\item Evolution equation for the helium atom after neutrino scattering has been obtained for recoil energies above 2 meV.
-\item The explicit form of Lindblad operators is obtained.
+\item Lindblad master equation for He recoil atom in He-II derived from first principles ($\Gamma_{\alpha\beta} \sim S(Q,\omega)$)
+\item Explicit form of Lindblad operators obtained (K.\,Stankevich, A.\,Studenikin, M.\,Vyalkov, PRD~111, 2025)
+\item MCWF: $\langle N_{\rm qp}\rangle = 53.3\pm1.8$ without cascade; $33.6\pm2.4$ with He-He cascade
+\item He-He cascade: 41\% of energy trapped as sub-Landau kinetic motion
+\item $^{55}$Fe calibration: $\sigma_{\rm tot}^{\rm calc}$ agrees with experiment within 2\%
+\item Geant4 MC: evaporation efficiency $\varepsilon_{\rm evap} \approx 8.9\%$ for SATURNE geometry
 \end{itemize}
 \end{block}
-\vspace{5mm}
-%\textbf{Prospects:}
-%\begin{itemize}
-%\item Development of the formalism to account for various scattering channels of helium atoms 
-%\item Obtaining estimates for the quasiparticle spectrum from neutrino scattering off a tritium source
-%\end{itemize}
+\textbf{Prospects:}
+\begin{itemize}
+\item Extend OQS formalism to include all scattering channels
+\item Quasiparticle spectrum estimates for tritium source neutrinos
+\end{itemize}
 \end{frame}
 
 
 \begin{frame}
 \centering
-\vspace{1.5cm} % Добавляет вертикальное пространство
+\vspace{1.5cm}
 {\Huge \textbf{Thank you for your attention}} \\[0.5cm]
 \end{frame}
 
-
-\end{document}
-\begin{frame}{Key Results}
-\begin{block}{}
-    K. Stankevich, A. Studenikin, M. Vyalkov, "Generalized Lindblad master equation for neutrino evolution" Phys. Rev. D 111 (2025)
-\end{block} 
-\begin{block}{For superfluid helium}
-\[
-\Gamma_{\alpha\beta}(\omega) = \frac{1}{2}S_{\alpha\beta}(\omega)
-\]
-\end{block}
-\begin{block}{Lindblad equation}
-\[
-\frac{d}{dt} \rho_S(t) = -i\left[H_{LS}, \rho_S(t)\right] + \mathcal{D}(\rho_S(t))
-\]
-\[
-\mathcal{D}(\rho_S) = \sum_\omega \sum_{\alpha,\beta} S_{\alpha\beta}(\omega) \left( 
-A_\beta(\omega) \rho_S A_\alpha^{\dagger}(\omega) - \frac{1}{2} \left\{ 
-A_\alpha^{\dagger}(\omega) A_\beta(\omega), \rho_S 
-\right\} 
-\right)
-\]
-\end{block}
-\end{frame}
-
-\section{Conclusion}
-\begin{frame}{Conclusion}
-\begin{block}{Results}
-\begin{itemize}
-\item Obtained evolution equation for He atom after neutrino scattering
-\item Developed OQS formalism for quasiparticle generation in SATURNE
-\end{itemize}
-\end{block}
-\textbf{Prospects:}
-\begin{itemize}
-\item Extend formalism to include various scattering channels
-\item Obtain quasiparticle spectrum estimates for tritium source neutrinos
-\end{itemize}
-\end{frame}
-
-\begin{frame}
-\centering \Large
-Thank you for your attention!\\
-\end{frame}
 
 \end{document}
